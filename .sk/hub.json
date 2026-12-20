@@ -1,0 +1,17 @@
+{
+  "titulo": "SK Um por -modular 20-12-2026, 02-50-30",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "SK Um por Um",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}

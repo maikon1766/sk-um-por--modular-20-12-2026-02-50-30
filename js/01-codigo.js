@@ -1,0 +1,1 @@
+try{document.documentElement.dataset.tema=localStorage.getItem('upu-tema')||'escuro'}catch(e){document.documentElement.dataset.tema='escuro'}

@@ -1,0 +1,1 @@
+]*)>([\s\S]*?)<\/style>/gi,(t,a,css)=>/data-de=/.test(a)?t:'<style'+a+'>'+cssCom(css,idx)+'
